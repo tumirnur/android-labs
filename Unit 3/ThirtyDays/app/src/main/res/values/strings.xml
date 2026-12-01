@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">30 дней Kotlin</string>
+    <string name="task_expanded">Задание раскрыто</string>
+    <string name="task_collapsed">Задание свёрнуто</string>
+    <string name="open_task">Открыть задание · день %1$d</string>
+    <string name="hide_task">Скрыть задание · день %1$d</string>
+</resources>
