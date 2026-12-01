@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">ArtSpace</string>
+
+    <!-- Подписи -->
+    <string name="previous">Предыдущее</string>
+    <string name="next">Следующее</string>
+    <string name="close">Закрыть</string>
+    <string name="art_position">%1$d из %2$d</string>
+    <string name="info_button">Показать информацию о картине</string>
+
+    <!-- Картины -->
+    <string name="art1_title">Тайная Вечеря</string>
+    <string name="art1_artist">Леонардо да Винчи</string>
+    <string name="art1_description">«Та́йная ве́черя» — монументальная роспись работы Леонардо да Винчи, изображающая сцену последней трапезы Христа со своими учениками.</string>
+
+    <!-- Картина 2 -->
+    <string name="art2_title">Чёрный квадрат</string>
+    <string name="art2_artist">Казимир Северинович Малевич</string>
+    <string name="art2_description">Чёрный супрематический квадрат — картина Казимира Малевича, созданная в 1915 году. Это одна из самых известных картин в мировом искусстве.</string>
+
+    <!-- Картина 3 -->
+    <string name="art3_title">Сикстинская мадонна</string>
+    <string name="art3_artist">Рафаэль Санти</string>
+    <string name="art3_description">«Сиксти́нская Мадо́нна» — картина итальянского живописца Рафаэля Санти, созданная по заказу папы Юлия II для церкви монастыря Сан-Систо в Пьяченце и известная под разными названиями. С 1754 года находится в Галерее старых мастеров в Дрездене.</string>
+
+    <!-- Картина 4 -->
+    <string name="art4_title">Последний день Помпеи</string>
+    <string name="art4_artist">Карл Павлович Брюллов</string>
+    <string name="art4_description">«Последний день Помпе́и» — крупноформатная картина русского художника Карла Брюллова, работа над которой была завершена в 1833 году. Хранится в Государственном Русском музее в Санкт-Петербурге. Размер — 456,5 × 651 см.</string>
+</resources>
